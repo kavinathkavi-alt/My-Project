@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Assignment</title>
+</head>
+<body>
+    <table border="1">
+        <caption><b>Registration Form</b></caption>
+        <tr>
+            <td><label for="NAME">Full Name:</label></td>
+            <td><input type="text" id="NAME" pattern="[A-Za-z\s]{2,50}" name="name" required placeholder="Enter your full name"></td>
+           
+        </tr>
+        <tr>
+            <td><label for="EMAIL">Email:</label></td>
+            <td><input type="email" id="EMAIL" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$" name="email" required placeholder="Enter your email"></td>
+        </tr>
+        <tr>
+            <td><label for="mobile">Mobile:</label></td>
+            <td><input type="number" id="mobile" name="mobile" min="0" required placeholder="Enter your mobile number"></td>
+        </tr>
+        <tr>
+            <td><label for="ADDRESS">Address:</label></td>
+            <td><input type="text" id="ADDRESS" name="address" required placeholder="Enter your address"></td>
+        </tr>
+        <tr><td>Gender</td></tr>
+        <tr>
+            <td><input type="radio" id="MALE" name="gender" value="male" required><label for="MALE">Male</label></td>
+           
+            <td><input type="radio" id="FEMALE" name="gender" value="female" required><label for="FEMALE">Female</label></td>
+            
+        </tr>
+        <tr><td>Date of Birth</td>
+            <td><input type="date" id="DOB" name="dob" required></td>
+        </tr>
+        <tr><td>Hobbies</td>
+            <td>
+                <label for="READING">Reading</label>
+                <input type="checkbox" id="READING" name="hobbies" value="reading">
+                <label for="Gardening">Gardening</label>
+                <input type="checkbox" id="Gardening" name="hobbies" value="traveling">
+                <label for="Swimming">Swimming</label>
+                <input type="checkbox" id="Swimming" name="hobbies" value="swimming">
+                   </td>
+        </tr>
+        <tr><td>Course</td>
+            <td>
+                <select name="course" id="COURSE" required>
+                    <option value="">Select a course</option>
+                    <option value="B.Tech">B.Tech</option>
+                    <option value="M.Tech">M.Tech</option>
+                    <option value="BCA">BCA</option>
+                    <option value="MCA">MCA</option>
+                </select>
+            </td>
+        </tr>
+        <tr><td>File Upload</td><td><input type="file" name="file" id="FILE" required></td></tr>
+        <tr><td>Username</td><td><input type="text" name="username" id="USERNAME" required placeholder="Enter your username"></td></tr>
+        <tr><td>Password</td><td><input type="password" name="password" id="PASSWORD" required placeholder="Enter your password"></td></tr>
+    <tr><td><input type="submit" value="Submit"></td><td><input type="reset" value="Reset"></td></tr>
+    </table>
+</body>
+</html>

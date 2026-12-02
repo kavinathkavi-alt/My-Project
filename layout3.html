@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.layout {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1fr;
+
+    grid-template-areas:
+        "header header menu"
+        "main main sidebar"
+        "footer footer footer";
+
+    gap: 10px;
+}
+
+.header {
+    grid-area: header;
+    background-color: navy;
+    color: white;
+}
+
+.menu {
+    grid-area: menu;
+    background-color: orange;
+}
+
+.main {
+    grid-area: main;
+    background-color: lightblue;
+    min-height: 200px;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: lightgreen;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: grey;
+    color: white;
+}
+
+.header, .menu, .main, .sidebar, .footer {
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    .layout {
+        grid-template-columns: 1fr;
+
+        grid-template-areas:
+            "header"
+            "menu"
+            "main"
+            "sidebar"
+            "footer";
+    }
+}
+
+    </style>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="layout">
+
+        <header class="header">
+            Header
+        </header>
+
+        <nav class="menu">
+            Menu
+        </nav>
+
+        <main class="main">
+            Main Content
+            <p>Welcome to CSS Grid Layout!</p>
+        </main>
+
+        <aside class="sidebar">
+            Sidebar
+        </aside>
+
+        <footer class="footer">
+            Footer
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
+</body>
+</html>
